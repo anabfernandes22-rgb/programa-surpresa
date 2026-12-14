@@ -89,7 +89,7 @@ html_code = """
   </div>
 
   <div id="mensagem">
-    ,<br><br>Eu amo muito você, Clara. ❤️
+    <br><br>Eu amo muito você, Clara. ❤️
   </div>
 
   <script>
